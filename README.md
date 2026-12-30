@@ -1,4 +1,6 @@
-# f*ck_data_brokers.py
+# buzz_off_data_brokers.py
+
+> A fork of [f*ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) with a tamer name. Run it with `python buzz_off_data_brokers.py`; the commands below work the same through that launcher.
 
 ![The man in the fedora gives the signal, a small shredder finds a data broker, buries him in letters and shreds the photos and IDs he collected](assets/banner.gif?raw=true)
 
